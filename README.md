@@ -82,7 +82,7 @@ Structured cabling for business, telephone, and VoIP networks is essential for r
 
 ---
 
-If your Columbus business requires professional cabling solutions for data, voice, or VoIP systems, contact a certified local contractor today. Efficient and structured cabling will keep your team connected, productive, and prepared for expansion.  
+If your Columbus business requires professional cabling solutions for data, voice, or VoIP systems, contact a certified local contractor today. Efficient and structured cabling will keep your team connected, productive, and prepared for expansion.
 
 ---
 
